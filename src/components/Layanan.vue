@@ -42,9 +42,6 @@ const services = ref([
             <h5 class="card-title">{{ service.title }}</h5>
             <p class="card-text">{{ service.description }}</p>
           </div>
-          <div class="card-footer bg-transparent border-top-0">
-            <button class="btn btn-outline-primary w-100">Pesan Sekarang</button>
-          </div>
         </div>
       </div>
       
